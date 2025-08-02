@@ -1,0 +1,155 @@
+
+
+#box {
+    border-radius: 30px;
+    width: 440px;
+    height: 240;
+    padding: auto;
+    margin: 40px 140px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 3px solid;
+    background-color: rgb(214, 212, 211);
+    text-align: left;
+    font-size: large;
+    text-indent: 10px;
+}
+
+#body {
+    background-color: rgb(155, 155, 155);
+    color: rgb(33, 73, 73);
+    font-size: 100px;
+}
+
+#abox {
+    border-radius: 30px;
+    width: 440px;
+    height: 230px;
+    margin: 40px 140px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 3px solid;
+    background-color: rgb(214, 212, 211);
+    text-align: left;
+    font-size: large;
+    text-indent: 10px;
+
+}
+
+#bbox {
+    border-radius: 30px;
+    width: 440px;
+    height: 275px;
+    margin: 40px 140px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 3px solid;
+    background-color: rgb(214, 212, 211);
+    text-align: left;
+    font-size: large;
+    text-indent: 10px;
+}
+
+#cbox {
+    border-radius: 30px;
+    width: 450px;
+    height: 185px;
+    margin: 40px 140px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 3px solid;
+    background-color: rgb(214, 212, 211);
+    text-align: left;
+    font-size: large;
+    box-shadow: 20px;
+    text-indent: 10px;
+}
+
+#dbox {
+    border-radius: 30px;
+    width: 445px;
+    height: 183px;
+    margin: 40px 140px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 3px solid;
+    background-color: rgb(214, 212, 211);
+    text-align: left;
+    font-size: large;
+    text-indent: 10px;
+}
+
+.title {
+    font-size: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-shadow: -15px 16px 5px rgba(125, 146, 133, 0.56);
+    text-align: center;
+
+}
+
+.form {
+    margin-top: 70px;
+    margin-bottom: 70px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    max-width: 700px;
+    background-color: rgb(174, 207, 215);
+    padding: 40px;
+    border-radius: 60px;
+    position: relative;
+    height: 2050px;
+}
+
+
+#button:active{
+    background-color: rgb(49, 87, 109);
+  color: white;
+}
+#button{
+    background-color: rgb(113, 132, 80);
+    padding: 10px;
+    border-radius: 110px;
+    border: none;
+    width: 120px;
+    max-height: 40px;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+    float: right;
+   
+}
+
+
+
+#legend-style {
+    color: rgb(69, 88, 88);
+    font-weight: bold;
+    text-align: left;
+    font-size: 30px;
+
+}
+
+.input {
+    padding: 05px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-sizing: border-box;
+    box-shadow: 4 2 7 rgb(4, 6, 6);
+}
+
+#alegend-style {
+    color: rgb(69, 88, 88);
+    font-weight: bold;
+    text-align: left;
+    font-size: 30px;
+}
+
+#ablegend-style {
+    color: rgb(69, 88, 88);
+    font-weight: bold;
+    text-align: left;
+    font-size: 30px;
+}
+
+.input:focus {
+    outline: none;
+    border: 2px solid rgb(0, 0, 0);
+    background-color: rgb(199, 214, 255);
+    color: rgb(0, 0, 0);
+}
